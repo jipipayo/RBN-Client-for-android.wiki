@@ -1,4 +1,3 @@
-# RBN Client: guía de uso / user guide
 
 [Español](#español) · [English](#english)
 
